@@ -1,0 +1,18 @@
+{
+  "name": "msprime",
+  "version": "1.0.0",
+  "title": "مكتبة msprime للغة APL",
+  "description": "محاكاة الأنساب. كلمات عربية للغة APL تلف حزمة msprime.",
+  "entry": "msprime_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "msprime"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "msprime"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-msprime"
+}
